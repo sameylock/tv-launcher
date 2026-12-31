@@ -63,11 +63,11 @@ pre{overflow-x:auto;background:#dfe8e3;border-radius:10px;padding:14px;margin:0 
 <section class="band light" id="packages"><div class="in"><h2>Packages</h2>
 <p style="margin-bottom:28px">OwnTV, Nuvio, mpv and Close All are made by other people. OwnTV, Nuvio and mpv download from their makers’ own GitHub pages.</p>
 <div class="apps">
-<div><h3>TV launcher</h3><p>A cleaner home screen with your apps, a clock and your own photo. Works on Android TV, Google TV and Android-based 4K Fire Sticks.</p><a class="get" id="get" href="tv-launcher-universal.apk" download>Download launcher</a><p class="small" id="note" role="status">780 KB. Android 7.1 or newer.</p></div>
+<div><h3>TV launcher</h3><p>A cleaner home screen with your apps, a clock and your own photo. Now with a Close all button in the top corner. For Android TV, Google TV and Android-based 4K Fire Sticks.</p><a class="get" id="get" href="tv-launcher-universal.apk" download>Download launcher</a><p class="small" id="note" role="status">Version 3.9, 780 KB. Android 7.1 or newer.</p></div>
 <div><h3>OwnTV</h3><p>A live TV player for Android TV. Add your own M3U, Xtream or Stalker source. Includes a TV guide, catch-up and profiles.</p><a class="get" href="https://github.com/ahXN00/OwnTV/releases/download/v5.2.3/OwnTV-v5.2.3.apk">Download OwnTV</a><p class="small">Version 5.2.3, 63 MB. Android 8 or newer. <a href="https://github.com/ahXN00/OwnTV">OwnTV on GitHub</a></p></div>
 <div><h3>Nuvio</h3><p>A media app that turns your own sources into a library with artwork, ratings and subtitles. This is the Android TV version.</p><a class="get" href="https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0/app-full-universal-release.apk">Download Nuvio</a><p class="small">Version 1.2.0, 218 MB, for any processor. Android 7 or newer. Short on space? Get the <a href="https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0/app-full-arm64-v8a-release.apk">64-bit ARM</a> (78 MB) or <a href="https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0/app-full-armeabi-v7a-release.apk">32-bit ARM</a> (75 MB) file. <a href="https://github.com/NuvioMedia/NuvioTV">Nuvio on GitHub</a></p></div>
 <div><h3>mpv</h3><p>A video player for files and streams. This build can ask for access to all files on the device.</p><a class="get" href="https://github.com/mpv-android/mpv-android/releases/download/2026-09-17/app-allstorage-universal-debug.apk">Download mpv</a><p class="small">17 September 2026 debug build, 149 MB. Android 11 or newer. <a href="https://github.com/mpv-android/mpv-android">mpv on GitHub</a></p></div>
-<div><h3>Close All</h3><p>Force stops your open apps with one press, one by one, about a second each. Not made for Fire TV.</p><a class="get" href="close-all.apk" download>Download Close All</a><p class="small">21 KB. Android TV or Google TV, Android 11 or newer. <a href="#close-all">How to set it up</a>. <a href="https://github.com/yinon-mitin/close-all">Close All on GitHub</a></p></div>
+<div><h3>Close All</h3><p>Force stops your open apps with one press, one by one. The launcher’s Close all button uses it. Not made for Fire TV.</p><a class="get" href="close-all.apk" download>Download Close All</a><p class="small">21 KB. Android TV or Google TV, Android 11 or newer. <a href="#close-all">How to set it up</a>. <a href="https://github.com/yinon-mitin/close-all">Close All on GitHub</a></p></div>
 </div></div></section>
 <section class="band"><div class="in"><h2>What you can change in the launcher</h2>
 <div class="feat">
@@ -90,14 +90,14 @@ adb shell settings put secure accessibility_enabled 1</code></pre></details></di
 </div>
 <p style="margin-top:24px">Tested on a virtual Android TV, not yet on a real Fire Stick. Fire TV sticks that run Vega OS, such as the 4K Select, can’t install Android apps.</p>
 <div id="close-all" style="margin-top:40px"><h2>Set up Close All</h2>
-<ol><li>Install the APK on your TV.</li><li>In Settings, System, Accessibility, turn on Close all.</li><li>Open the app to close everything. Press OK as it starts to choose apps to keep running.</li></ol>
-<p style="margin-top:14px">Android 13 and newer may block the app or its accessibility permission unless you install it from a computer with adb.</p>
+<ol><li>Install the APK on your TV.</li><li>In Settings, System, Accessibility, turn on Close all.</li><li>Open the app, or press Close all in the launcher, to close the apps you’ve installed. Press OK as it starts to choose apps to keep running.</li></ol>
+<p style="margin-top:14px">Android 13 and newer may block the app or its accessibility permission unless you install it from a computer with adb. On Fire TV, the launcher’s button can only ask Android to close apps in the background, so some may stay open.</p>
 <p>Made by yinon-mitin and shared under the MIT licence.</p></div>
 </div></section>
 </main>
 <footer class="band" style="background:#083c3f"><div class="in small">
 <p>A modified version of the open-source <a href="https://github.com/Gathin23/cleanyourtv">CleanYourTV</a> launcher. Not made or endorsed by that project. <a href="licenses.txt" id="lic">Licences</a></p>
-<p style="margin:0">SHA-256 checksums. Launcher: <code>d0fcc6d1f1d88a78a57068d39b41693523520edf65a7b873df6729c26f50d7ee</code><br>Close All: <code>6b31d9fee44c680a43972c601002d6a355cb955bbdbde4607f34bbfb5171912e</code></p>
+<p style="margin:0">SHA-256 checksums. Launcher: <code>554ee00525413a850e81fd26bc1fcde5cea9558d7c1094e96632b94358f3cf1f</code><br>Close All: <code>6b31d9fee44c680a43972c601002d6a355cb955bbdbde4607f34bbfb5171912e</code></p>
 </div></footer>
 <script>
 {
