@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>TV launcher download</title>
-<meta name="claude:search" content="Download page for a home screen launcher APK for Android TV, Google TV and Android-based 4K Fire Sticks. A Packages section offers five downloads: the launcher, OwnTV, Nuvio, mpv and Close All. Short steps explain how to install the launcher and set up Close All. Deep teal page with a drawing of a television showing the launcher. Also known as an app download site or landing page.">
+<meta name="claude:search" content="Download page for a home screen launcher APK for Android TV, Google TV and Android-based 4K Fire Sticks. A Packages section offers six downloads: the launcher, OwnTV, Nuvio, mpv, Close All and Home Redirect. Short steps explain how to install the launcher and set up Close All. Deep teal page with a drawing of a television showing the launcher. Also known as an app download site or landing page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap">
 <style>
@@ -61,13 +61,14 @@ pre{overflow-x:auto;background:#dfe8e3;border-radius:10px;padding:14px;margin:0 
 </div></header>
 <main>
 <section class="band light" id="packages"><div class="in"><h2>Packages</h2>
-<p style="margin-bottom:28px">OwnTV, Nuvio, mpv and Close All are made by other people. OwnTV, Nuvio and mpv download from their makers’ own GitHub pages.</p>
+<p style="margin-bottom:28px">Every app here except the launcher is made by other people. OwnTV, Nuvio, mpv and Home Redirect download from their makers’ own GitHub pages.</p>
 <div class="apps">
 <div><h3>TV launcher</h3><p>A cleaner home screen with your apps, a clock and your own photo. Now with a Close all button in the top corner. For Android TV, Google TV and Android-based 4K Fire Sticks.</p><a class="get" id="get" href="tv-launcher-universal.apk" download>Download launcher</a><p class="small" id="note" role="status">Version 3.9, 780 KB. Android 7.1 or newer.</p></div>
 <div><h3>OwnTV</h3><p>A live TV player for Android TV. Add your own M3U, Xtream or Stalker source. Includes a TV guide, catch-up and profiles.</p><a class="get" href="https://github.com/ahXN00/OwnTV/releases/download/v5.2.3/OwnTV-v5.2.3.apk">Download OwnTV</a><p class="small">Version 5.2.3, 63 MB. Android 8 or newer. <a href="https://github.com/ahXN00/OwnTV">OwnTV on GitHub</a></p></div>
 <div><h3>Nuvio</h3><p>A media app that turns your own sources into a library with artwork, ratings and subtitles. This is the Android TV version.</p><a class="get" href="https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0/app-full-universal-release.apk">Download Nuvio</a><p class="small">Version 1.2.0, 218 MB, for any processor. Android 7 or newer. Short on space? Get the <a href="https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0/app-full-arm64-v8a-release.apk">64-bit ARM</a> (78 MB) or <a href="https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0/app-full-armeabi-v7a-release.apk">32-bit ARM</a> (75 MB) file. <a href="https://github.com/NuvioMedia/NuvioTV">Nuvio on GitHub</a></p></div>
 <div><h3>mpv</h3><p>A video player for files and streams. This build can ask for access to all files on the device.</p><a class="get" href="https://github.com/mpv-android/mpv-android/releases/download/2026-09-17/app-allstorage-universal-debug.apk">Download mpv</a><p class="small">17 September 2026 debug build, 149 MB. Android 11 or newer. <a href="https://github.com/mpv-android/mpv-android">mpv on GitHub</a></p></div>
 <div><h3>Close All</h3><p>Force stops your open apps with one press, one by one. The launcher’s Close all button uses it. Not made for Fire TV.</p><a class="get" href="close-all.apk" download>Download Close All</a><p class="small">21 KB. Android TV or Google TV, Android 11 or newer. <a href="#close-all">How to set it up</a>. <a href="https://github.com/yinon-mitin/close-all">Close All on GitHub</a></p></div>
+<div><h3>Home Redirect</h3><p>Makes the Fire TV Home button open your own launcher. You’ll need to turn on ADB debugging to set it up.</p><a class="get" href="https://github.com/Home-Redirect/firetv-home-redirect/releases/latest/download/home-redirect.apk">Download Home Redirect</a><p class="small">Latest version, about 275 KB. Fire TV only. <a href="https://github.com/Home-Redirect/firetv-home-redirect#quick-setup">How to set it up</a>. <a href="https://github.com/Home-Redirect/firetv-home-redirect">Home Redirect on GitHub</a></p></div>
 </div></div></section>
 <section class="band"><div class="in"><h2>What you can change in the launcher</h2>
 <div class="feat">
@@ -82,7 +83,7 @@ pre{overflow-x:auto;background:#dfe8e3;border-radius:10px;padding:14px;margin:0 
 <div><h3>Android TV and Google TV</h3>
 <ol><li>Download the APK and copy it to your TV, for example on a USB stick.</li><li>Open the file on the TV and allow the install when asked.</li><li>Open the launcher, then go to Launcher settings and Default home.</li><li>If Home still opens the old screen, choose “Open this launcher with the Home button” in the same settings.</li></ol></div>
 <div><h3>4K Fire Stick</h3>
-<ol><li>Put the APK on the stick and allow the install when asked.</li><li>Open the launcher from your apps.</li><li>Optional: set up the Home button from a computer. Amazon’s screen may show for a moment first.</li></ol>
+<ol><li>Put the APK on the stick and allow the install when asked.</li><li>Open the launcher from your apps.</li><li>Optional: make the Home button open the launcher. Use Home Redirect, or set it up from a computer below, but not both. With the computer method, Amazon’s screen may show for a moment first.</li></ol>
 <details><summary>Home button setup for Fire Stick</summary>
 <p>Turn on ADB debugging in Settings, My Fire TV, Developer options. Connect with adb, then run both lines. The first replaces any accessibility service that is already on.</p>
 <pre><code>adb shell settings put secure enabled_accessibility_services com.gathin.tvhome/com.gathin.tvhome.HomeKeyService
